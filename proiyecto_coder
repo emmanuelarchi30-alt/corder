@@ -1,0 +1,17 @@
+vanilla = 0
+chocolate = 0
+strawberry = 0
+
+for i in range(5):
+    flavor = input("Enter flavor (vanilla, chocolate, strawberry): ")
+
+    if flavor == "vanilla":
+        vanilla += 1
+    elif flavor == "chocolate":
+        chocolate += 1
+    elif flavor == "strawberry":
+        strawberry += 1
+
+print("Vanilla:", vanilla)
+print("Chocolate:", chocolate)
+print("Strawberry:", strawberry)
